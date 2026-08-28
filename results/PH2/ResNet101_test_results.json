@@ -1,0 +1,24 @@
+{
+    "model": "ResNet101",
+    "dataset": "PH2",
+    "accuracy": 0.2,
+    "precision": 0.2,
+    "sensitivity": 1.0,
+    "specificity": 0.0,
+    "f1_score": 0.3333333333333333,
+    "roc_auc": 0.6736111111111112,
+    "confusion_matrix": [
+        [
+            0,
+            24
+        ],
+        [
+            0,
+            6
+        ]
+    ],
+    "TN": 0,
+    "FP": 24,
+    "FN": 0,
+    "TP": 6
+}

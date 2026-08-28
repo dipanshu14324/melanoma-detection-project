@@ -1,0 +1,2 @@
+Model,Dataset,Accuracy,Precision,Sensitivity,Specificity,F1-Score,ROC-AUC,TN,FP,FN,TP
+ConvNeXt,PH2,20.0,20.0,100.0,0.0,33.33333333333333,45.83333333333333,0,24,0,6

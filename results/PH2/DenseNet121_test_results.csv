@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Sensitivity,Specificity,F1-Score,ROC-AUC,TN,FP,FN,TP
+DenseNet121,73.33333333333333,25.0,16.666666666666664,87.5,20.0,81.25,21,3,5,1

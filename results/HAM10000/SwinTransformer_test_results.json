@@ -1,0 +1,15 @@
+{
+    "Model": "SwinTransformer",
+    "Dataset": "HAM10000",
+    "Accuracy": 0.6686626746506986,
+    "Precision": 0.21901528013582344,
+    "Sensitivity": 0.7724550898203593,
+    "Specificity": 0.655688622754491,
+    "F1-Score": 0.3412698412698413,
+    "ROC-AUC": 0.7763813689985298,
+    "TN": 876,
+    "FP": 460,
+    "FN": 38,
+    "TP": 129,
+    "Test_Samples": 1503
+}

@@ -1,0 +1,2 @@
+Model,Accuracy (%),Precision (%),Sensitivity (%),Specificity (%),F1-Score (%),ROC-AUC (%)
+DenseNet121,88.4896872920825,25.0,1.7964071856287425,99.32634730538922,3.35195530726257,75.58490802825487

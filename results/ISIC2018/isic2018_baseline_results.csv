@@ -1,0 +1,6 @@
+Model,Accuracy (%),Precision (%),Sensitivity (%),F1-Score (%),ROC-AUC (%)
+DenseNet121,88.49,25.0,1.8,3.35,75.58
+EfficientNetV2B0,88.89,0.0,0.0,0.0,64.13
+MobileNetV2,88.76,44.44,4.79,8.65,78.78
+ResNet50,89.09,63.64,4.19,7.87,73.71
+Xception,89.09,80.0,2.4,4.65,72.7

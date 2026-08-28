@@ -1,0 +1,14 @@
+{
+    "Model": "ConvNeXt",
+    "Dataset": "PH2",
+    "Accuracy": 20.0,
+    "Precision": 20.0,
+    "Sensitivity": 100.0,
+    "Specificity": 0.0,
+    "F1-Score": 33.33333333333333,
+    "ROC-AUC": 45.83333333333333,
+    "TN": 0,
+    "FP": 24,
+    "FN": 0,
+    "TP": 6
+}

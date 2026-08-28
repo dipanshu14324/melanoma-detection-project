@@ -1,0 +1,15 @@
+{
+    "Model": "ProposedModel",
+    "Dataset": "HAM10000",
+    "Accuracy": 0.7152361942781105,
+    "Precision": 0.24660194174757283,
+    "Sensitivity": 0.7604790419161677,
+    "Specificity": 0.7095808383233533,
+    "F1-Score": 0.3724340175953079,
+    "ROC-AUC": 0.8235370576212843,
+    "TN": 948,
+    "FP": 388,
+    "FN": 40,
+    "TP": 127,
+    "Test_Samples": 1503
+}

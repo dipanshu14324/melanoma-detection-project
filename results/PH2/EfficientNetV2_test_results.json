@@ -1,0 +1,14 @@
+{
+    "Model": "EfficientNetV2",
+    "Dataset": "PH2",
+    "Accuracy": 80.0,
+    "Precision": 0.0,
+    "Sensitivity": 0.0,
+    "Specificity": 100.0,
+    "F1-Score": 0.0,
+    "ROC-AUC": 40.972222222222214,
+    "TN": 24,
+    "FP": 0,
+    "FN": 6,
+    "TP": 0
+}

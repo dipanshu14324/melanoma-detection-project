@@ -1,0 +1,18 @@
+{
+    "model": "ResNet101",
+    "dataset": "HAM10000",
+    "test_samples": 1503,
+    "threshold": 0.5,
+    "accuracy": 0.7198935462408517,
+    "precision": 0.242914979757085,
+    "sensitivity": 0.718562874251497,
+    "specificity": 0.7200598802395209,
+    "f1_score": 0.3630862329803328,
+    "roc_auc": 0.7966312883215605,
+    "confusion_matrix": {
+        "TN": 962,
+        "FP": 374,
+        "FN": 47,
+        "TP": 120
+    }
+}

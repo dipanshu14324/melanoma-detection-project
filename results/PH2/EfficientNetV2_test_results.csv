@@ -1,0 +1,2 @@
+Model,Dataset,Accuracy,Precision,Sensitivity,Specificity,F1-Score,ROC-AUC,TN,FP,FN,TP
+EfficientNetV2,PH2,80.0,0.0,0.0,100.0,0.0,40.972222222222214,24,0,6,0

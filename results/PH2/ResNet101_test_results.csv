@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Sensitivity,Specificity,F1-Score,ROC-AUC
+ResNet101,20.0,20.0,100.0,0.0,33.33333333333333,67.36111111111111
